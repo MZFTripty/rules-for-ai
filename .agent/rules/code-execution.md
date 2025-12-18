@@ -247,11 +247,11 @@ or the design token system is considered a violation of this rulebook.
 
 - Framework: Next.js (App Router)  
 - Language: TypeScript (strict)  
-- Styling: Tailwind CSS  
+- Styling: Tailwind CSS , shadcn 
 - Forms: React Hook Form + Zod  
 - State: Zustand, TanStack Query  
 - Auth: NextAuth / Custom JWT  
-- Database: Prisma + PostgreSQL  
+- Database: supabase/ Prisma + PostgreSQL  
 - Animation: Framer Motion  
 
 ### 11.2 Disallowed
